@@ -2,7 +2,7 @@
 
 SuperPlane is an **open source control plane for platform engineering**.
 It lets you define and run event-based workflows across the tools you already
-use such as Git, CI/CD, observability, incident response, infra, and notifications.
+use, such as Git, CI/CD, observability, incident response, infrastructure , and notifications.
 
 ![SuperPlane screenshot](./screenshot.png)
 
@@ -14,10 +14,10 @@ use such as Git, CI/CD, observability, incident response, infra, and notificatio
   <a href="https://discord.gg/KC78eCNsnw"><img src="https://img.shields.io/discord/1409914582239023200?label=discord" alt="Discord server" /></a>
 </p>
 
-This project is in alpha stage and moving quickly. Expect rough edges and occasional
+This project is in the alpha stage and moving quickly. Expect rough edges and occasional
 breaking changes while we stabilize the core model and integrations.
 If you try it and hit something confusing, please [open an issue](https://github.com/superplanehq/superplane/issues/new).
-Early feedback is extremely valuable.
+Early feedback is very valuable.
 
 ## What it does
 
@@ -174,7 +174,7 @@ SuperPlane integrates with the tools you already use. Each integration provides 
 
 ## Production installation
 
-You can deploy SuperPlane on a single host or on Kubernetes:
+You can deploy SuperPlane on a single host or Kubernetes:
 
 - **[Single Host Installation](https://docs.superplane.com/installation/overview/#single-host-installation)** - Deploy on AWS EC2, GCP Compute Engine, or other cloud providers
 - **[Kubernetes Installation](https://docs.superplane.com/installation/overview/#kubernetes)** - Deploy on GKE, EKS, or any Kubernetes cluster
